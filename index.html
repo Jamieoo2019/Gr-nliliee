@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Die Grünlilie 🌿</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #102d22, #1d5138, #102d22);
+    color: white;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.tag {
+    display: inline-block;
+    background: #ffffff20;
+    border: 1px solid #ffffff30;
+    padding: 8px 18px;
+    border-radius: 30px;
+    color: #b6f5c5;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(40px, 8vw, 75px);
+    font-weight: 800;
+    line-height: 1.1;
+    background: linear-gradient(90deg, #c4ffcf, #64d98c);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.subtitle {
+    color: #c4ddcb;
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: center;
+    margin: 20px 0 40px;
+}
+
+.hero img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px #0005;
+}
+
+.intro {
+    background: #ffffff12;
+    border: 1px solid #ffffff25;
+    padding: 30px;
+    border-radius: 25px;
+    backdrop-filter: blur(15px);
+}
+
+.intro h2 {
+    color: #a7f5b7;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    color: #d3e7d8;
+    line-height: 1.8;
+}
+
+.section-title {
+    font-size: 27px;
+    margin: 40px 0 20px;
+    color: #c4ffcf;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.card {
+    background: #ffffff12;
+    border: 1px solid #ffffff20;
+    padding: 23px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: #ffffff20;
+}
+
+.card .icon {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    color: #a7f5b7;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #d3e7d8;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.highlight {
+    background: linear-gradient(120deg, #2e8050, #225c3c);
+    padding: 30px;
+    border-radius: 25px;
+    margin-top: 35px;
+    border: 1px solid #ffffff30;
+}
+
+.highlight h2 {
+    margin-bottom: 12px;
+    color: #c4ffcf;
+}
+
+.highlight p {
+    line-height: 1.8;
+    color: #e0f5e5;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 10px 20px;
+    color: #a9cdb3;
+    font-size: 13px;
+}
+
+@media(max-width: 700px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero img {
+        height: 250px;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+    <div class="tag">🌱 PFLANZEN-STECKBRIEF</div>
+    <h1>Die Grünlilie</h1>
+    <p class="subtitle">Eine wunderschöne und pflegeleichte Zimmerpflanze</p>
+</header>
+
+<section class="hero">
+    <img
+    src="https://images.unsplash.com/photo-1572688484438-313a6e50c333?w=900"
+    alt="Grüne Zimmerpflanze">
+
+    <div class="intro">
+        <h2>🌿 Willkommen!</h2>
+        <p>
+        Die Grünlilie ist eine beliebte Zimmerpflanze.
+        Sie ist bekannt für ihre langen, schmalen Blätter
+        und ihre einfache Pflege. Besonders schön sind
+        ihre kleinen Ableger, die an langen Trieben wachsen.
+        </p>
+    </div>
+</section>
+
+<h2 class="section-title">📋 Der Steckbrief</h2>
+
+<div class="grid">
+
+    <div class="card">
+        <div class="icon">🔬</div>
+        <h3>Botanischer Name</h3>
+        <p>Chlorophytum comosum</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">🌍</div>
+        <h3>Herkunft</h3>
+        <p>Südliches Afrika</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">🌱</div>
+        <h3>Pflanzenfamilie</h3>
+        <p>Spargelgewächse (Asparagaceae)</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">📏</div>
+        <h3>Größe</h3>
+        <p>Etwa 20–40 cm hoch, mit langen Blütentrieben</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">☀️</div>
+        <h3>Standort</h3>
+        <p>Hell bis halbschattig, keine starke Mittagssonne</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">💧</div>
+        <h3>Wasserbedarf</h3>
+        <p>Regelmäßig gießen, Staunässe vermeiden</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">🌡️</div>
+        <h3>Temperatur</h3>
+        <p>Am liebsten normale Zimmertemperatur (18–25 °C)</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">🌸</div>
+        <h3>Blüten</h3>
+        <p>Kleine, weiße Blüten an langen Trieben</p>
+    </div>
+
+</div>
+
+<h2 class="section-title">🪴 Pflege der Grünlilie</h2>
+
+<div class="grid">
+
+    <div class="card">
+        <div class="icon">💦</div>
+        <h3>Gießen</h3>
+        <p>Die Erde sollte leicht feucht bleiben.
+        Vor dem nächsten Gießen darf die obere Erdschicht antrocknen.</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">☀️</div>
+        <h3>Licht</h3>
+        <p>Ein heller Platz ohne direkte, starke Mittagssonne ist ideal.</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">✂️</div>
+        <h3>Vermehrung</h3>
+        <p>Die kleinen Ableger können abgeschnitten und in Wasser oder Erde bewurzelt werden.</p>
+    </div>
+
+    <div class="card">
+        <div class="icon">🌿</div>
+        <h3>Düngen</h3>
+        <p>Während der Wachstumszeit von Frühjahr bis Herbst gelegentlich mit Flüssigdünger düngen.</p>
+    </div>
+
+</div>
+
+<div class="highlight">
+    <h2>💡 Schon gewusst?</h2>
+    <p>
+    Die Grünlilie bildet lange Triebe, an denen kleine
+    Tochterpflanzen wachsen. Diese können ganz einfach
+    eingepflanzt werden. So entstehen aus einer einzigen
+    Pflanze viele neue Grünlilien!
+    </p>
+</div>
+
+<footer>
+    🌿 DIE GRÜNLILIE · EIN KLEINES WUNDER DER NATUR 🌿
+    <br><br>
+    Erstellt mit 💚
+</footer>
+
+</div>
+</body>
+</html>
